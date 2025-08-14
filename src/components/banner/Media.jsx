@@ -1,47 +1,55 @@
 // imports of media icons
-import React from 'react';
-import { FaFacebookF, FaTwitter, FaLinkedinIn, FaReact, FaGithub } from "react-icons/fa";
-import { SiTailwindcss, SiFigma, SiNextdotjs, SiJavascript, SiMongodb, SiNodedotjs } from "react-icons/si";
+import React from "react";
+import { FaLinkedinIn, FaGithub } from "react-icons/fa";
+import {
+  SiTailwindcss,
+  SiFigma,
+  SiNextdotjs,
+  SiJavascript,
+  SiMongodb,
+  SiNodedotjs,
+  SiMysql,
+  SiTypescript,
+  SiStyledcomponents,
+  SiHtml5,
+  SiCss3,
+  SiReact,
+} from "react-icons/si";
 const Media = () => {
-  // This component displays social media icons and best skill icons
   return (
-    <div className="flex flex-col xl:flex-row gap-6 lgl:gap-0 justify-between">
+    <div className="flex flex-col flex-wrap justify-between gap-6">
       <div>
-        <h2 className="text-base uppercase font-titleFont mb-4">Find me in</h2>
+        <h2 className="mb-4 text-base uppercase font-titleFont">Find me in</h2>
         <div className="flex gap-4">
           <span className="bannerIcon">
-            <a href="https://www.facebook.com/profile.php?id=100075378249781" target="_blank" rel="noopener noreferrer">
-              <FaFacebookF />
-            </a>
-          </span>
-          <span className="bannerIcon">
-            <a href="https://x.com/musyoki_017" target="_blank" rel="noopener noreferrer">
-              <FaTwitter />
-            </a>
-          </span>
-          <span className="bannerIcon">
-            <span className="bannerIcon">
-              <a href="https://www.linkedin.com/in/daniel-ndeto-187a8b292" target="_blank" rel="noopener noreferrer">
+            <a
+              href="www.linkedin.com/in/muhammad-haider-a14774205"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span className="bannerIcon">
                 <FaLinkedinIn />
-              </a>
-            </span>
-          </span>
-          <span className="bannerIcon">
-            <a href="https://github.com/daniel-ndeto" target="_blank" rel="noopener noreferrer">
-              <FaGithub />
+              </span>
             </a>
           </span>
+          <a
+            href="https://github.com/Haiderarswift"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span className="bannerIcon">
+              <FaGithub />
+            </span>
+          </a>
         </div>
       </div>
-      {/* This section displays the best skills of the developer */}
-      {/* The icons are displayed using react-icons library */}
       <div>
-        <h2 className="text-base uppercase font-titleFont mb-4">
+        <h2 className="mb-4 text-base uppercase font-titleFont">
           BEST SKILL ON
         </h2>
-        <div className="flex gap-4">
+        <div className="flex flex-wrap gap-4">
           <span className="bannerIcon">
-            <FaReact />
+            <SiReact />
           </span>
           <span className="bannerIcon">
             <SiNextdotjs />
@@ -61,10 +69,25 @@ const Media = () => {
           <span className="bannerIcon">
             <SiNodedotjs />
           </span>
+          <span className="bannerIcon">
+            <SiMysql />
+          </span>
+          <span className="bannerIcon">
+            <SiTypescript />
+          </span>
+          <span className="bannerIcon">
+            <SiStyledcomponents />
+          </span>
+          <span className="bannerIcon">
+            <SiHtml5 />
+          </span>
+          <span className="bannerIcon">
+            <SiCss3 />
+          </span>
         </div>
       </div>
     </div>
   );
-}
+};
 
-export default Media
+export default Media;

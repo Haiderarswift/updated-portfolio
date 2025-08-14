@@ -1,13 +1,16 @@
 // Importing the logo image
-import logo from "./images/logo.png";
+import logo from "./images/logo.svg";
 
 // Importing the banner image used in the application
 import bannerImg from "./images/bannerImg.png";
 
 // Importing images for different projects
-import projectOne from "./images/projects/projectOne.jpg";
-import projectTwo from "./images/projects/projectTwo.jpg";
-import projectThree from "./images/projects/projectThree.jpeg";
+import projectOne from "./images/projects/ourSupport.png";
+import projectTwo from "./images/projects/projectOne.png";
+import projectThree from "./images/projects/projectThree.png";
+import projectFour from "./images/projects/projectFour.png";
+import projectFive from "./images/projects/projectFive.png";
+import projectSix from "./images/projects/projectSix.png";
 
 // Importing testimonial-related images
 import testimonialOne from "./images/testmonial/testimonialOne.png";
@@ -24,6 +27,9 @@ export {
   projectOne,
   projectTwo,
   projectThree,
+  projectFour,
+  projectFive,
+  projectSix,
   testimonialOne,
   testimonialTwo,
   quote,

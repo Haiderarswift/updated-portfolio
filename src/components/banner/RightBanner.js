@@ -1,12 +1,9 @@
-import React from 'react'
-import { bannerImg } from "../../assets/index";
+import React from 'react';
+import bannerImg from "../../assets/images/bannerImage.png";
 
-// RightBanner component that displays an image and a gradient background
-// This component is used to showcase a banner image with a gradient overlay
-// The image is imported from the assets folder
 const RightBanner = () => {
   return (
-    <div className="w-full lgl:w-1/2 flex justify-center items-center relative">
+    <div className="relative flex items-center justify-end w-full lgl:w-1/2">
       <img
         className="w-[300px] h-[400px] lgl:w-[500px] lgl:h-[680px] z-10"
         src={bannerImg}
@@ -17,4 +14,4 @@ const RightBanner = () => {
   );
 }
 
-export default RightBanner
+export default RightBanner;

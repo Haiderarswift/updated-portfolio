@@ -1,14 +1,14 @@
 import React,{useState} from 'react'
 import Title from '../layouts/Title';
-import ContactLeft from './ContactLeft';
+// import ContactLeft from './ContactLeft';
 
 // This component is used to create a contact form
 const Contact = () => {
-  const [username, setUsername] = useState("");
-  const [phoneNumber, setPhoneNumber] = useState("");
+  // const [username, setUsername] = useState("");
+  // const [phoneNumber, setPhoneNumber] = useState("");
   const [email, setEmail] = useState("");
-  const [subject, setSubject] = useState("");
-  const [message, setMessage] = useState("");
+  // const [subject, setSubject] = useState("");
+  // const [message, setMessage] = useState("");
   const [errMsg, setErrMsg] = useState("");
   const [successMsg, setSuccessMsg] = useState("");
 
@@ -22,28 +22,16 @@ const Contact = () => {
 
   const handleSend = (e) => {
     e.preventDefault();
-    if (username === "") {
-      setErrMsg("Username is required!");
-    } else if (phoneNumber === "") {
-      setErrMsg("Phone number is required!");
-    } else if (email === "") {
+    if (email === "") {
       setErrMsg("Please give your Email!");
     } else if (!emailValidation(email)) {
       setErrMsg("Give a valid Email!");
-    } else if (subject === "") {
-      setErrMsg("Plese give your Subject!");
-    } else if (message === "") {
-      setErrMsg("Message is required!");
     } else {
       setSuccessMsg(
-        `Thank you dear ${username}, Your Messages has been sent Successfully!`
+        `Thank you dear, Your Messages has been sent Successfully!`
       );
       setErrMsg("");
-      setUsername("");
-      setPhoneNumber("");
       setEmail("");
-      setSubject("");
-      setMessage("");
     }
   };
   // This function handles the form submission and validates the input fields
@@ -53,27 +41,27 @@ const Contact = () => {
       id="contact"
       className="w-full py-20 border-b-[1px] border-b-black"
     >
-      <div className="flex justify-center items-center text-center">
-        <Title title="CONTACT" des="Contact With Me" />
+      <div className="flex items-center justify-center text-center">
+        <Title title="CONTACT" des="Get in Touch with Me" />
       </div>
       <div className="w-full">
-        <div className="w-full h-auto flex flex-col lgl:flex-row justify-between">
-          <ContactLeft />
+        <div className="flex flex-col justify-center w-full h-auto lgl:flex-row">
+          {/* <ContactLeft /> */}
           <div className="w-full lgl:w-[60%] h-full py-10 bg-gradient-to-r from-[#1e2024] to-[#23272b] flex flex-col gap-8 p-4 lgl:p-8 rounded-lg shadow-shadowOne">
-            <form className="w-full flex flex-col gap-4 lgl:gap-6 py-2 lgl:py-5">
+            <form className="flex flex-col w-full gap-4 py-2 lgl:gap-6 lgl:py-5">
               {errMsg && (
-                <p className="py-3 bg-gradient-to-r from-[#1e2024] to-[#23272b] shadow-shadowOne text-center text-orange-500 text-base tracking-wide animate-bounce">
+                <p className="py-3 bg-gradient-to-r from-[#1e2024] to-[#23272b] shadow-shadowOne text-center text-orange-500 text-base tracking-wide animate-bounce rounded-lg">
                   {errMsg}
                 </p>
               )}
               {successMsg && (
-                <p className="py-3 bg-gradient-to-r from-[#1e2024] to-[#23272b] shadow-shadowOne text-center text-green-500 text-base tracking-wide animate-bounce">
+                <p className="py-3 bg-gradient-to-r from-[#1e2024] to-[#23272b] shadow-shadowOne text-center text-green-500 text-base tracking-wide animate-bounce rounded-lg">
                   {successMsg}
                 </p>
               )}
-              <div className="w-full flex flex-col lgl:flex-row gap-10">
-                <div className="w-full lgl:w-1/2 flex flex-col gap-4">
-                  <p className="text-sm text-gray-400 uppercase tracking-wide">
+              {/* <div className="flex flex-col w-full gap-10 lgl:flex-row">
+                <div className="flex flex-col w-full gap-4 lgl:w-1/2">
+                  <p className="text-sm tracking-wide text-gray-400 uppercase">
                     Your name
                   </p>
                   <input
@@ -86,8 +74,8 @@ const Contact = () => {
                     type="text"
                   />
                 </div>
-                <div className="w-full lgl:w-1/2 flex flex-col gap-4">
-                  <p className="text-sm text-gray-400 uppercase tracking-wide">
+                <div className="flex flex-col w-full gap-4 lgl:w-1/2">
+                  <p className="text-sm tracking-wide text-gray-400 uppercase">
                     Phone Number
                   </p>
                   <input
@@ -100,12 +88,13 @@ const Contact = () => {
                     type="text"
                   />
                 </div>
-              </div>
+              </div> */}
               <div className="flex flex-col gap-4">
-                <p className="text-sm text-gray-400 uppercase tracking-wide">
+                <p className="text-sm tracking-wide text-gray-400 uppercase">
                   Email
                 </p>
                 <input
+                placeholder='Enter your Email'
                   onChange={(e) => setEmail(e.target.value)}
                   value={email}
                   className={`${
@@ -115,8 +104,8 @@ const Contact = () => {
                   type="email"
                 />
               </div>
-              <div className="flex flex-col gap-4">
-                <p className="text-sm text-gray-400 uppercase tracking-wide">
+              {/* <div className="flex flex-col gap-4">
+                <p className="text-sm tracking-wide text-gray-400 uppercase">
                   Subject
                 </p>
                 <input
@@ -130,7 +119,7 @@ const Contact = () => {
                 />
               </div>
               <div className="flex flex-col gap-4">
-                <p className="text-sm text-gray-400 uppercase tracking-wide">
+                <p className="text-sm tracking-wide text-gray-400 uppercase">
                   Message
                 </p>
                 <textarea
@@ -142,25 +131,15 @@ const Contact = () => {
                   cols="30"
                   rows="8"
                 ></textarea>
-              </div>
+              </div> */}
               <div className="w-full">
                 <button
                   onClick={handleSend}
                   className="w-full h-12 bg-[#141518] rounded-lg text-base text-gray-400 tracking-wider uppercase hover:text-white duration-300 hover:border-[1px] hover:border-designColor border-transparent"
                 >
-                  Send Message
+                  Get in Touch
                 </button>
               </div>
-              {errMsg && (
-                <p className="py-3 bg-gradient-to-r from-[#1e2024] to-[#23272b] shadow-shadowOne text-center text-orange-500 text-base tracking-wide animate-bounce">
-                  {errMsg}
-                </p>
-              )}
-              {successMsg && (
-                <p className="py-3 bg-gradient-to-r from-[#1e2024] to-[#23272b] shadow-shadowOne text-center text-green-500 text-base tracking-wide animate-bounce">
-                  {successMsg}
-                </p>
-              )}
             </form>
           </div>
         </div>
